@@ -72,12 +72,13 @@ h2{font-size:clamp(1.8rem,3.1vw,2.6rem);line-height:1.2;letter-spacing:-.05em;ma
 .screens-section{background:linear-gradient(180deg,#fdfaff,#fff9fd);border-block:1px solid #f1e7f3}
 .screen-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .shot{background:white;border:1px solid #eddef1;border-radius:17px;overflow:hidden;box-shadow:var(--soft-shadow)}
-.shot img{width:100%;display:block;aspect-ratio:1.2;object-fit:cover;object-position:top}
+.shot img{width:100%;display:block;aspect-ratio:1200/780;object-fit:contain;object-position:center}
 .shot div{padding:14px 17px}.shot strong{display:block}.shot span{font-size:.81rem;color:var(--muted)}
 .notice{background:#fff6fb;border:1px solid #f2d8e8;border-radius:13px;padding:17px 20px;color:#704861;font-size:.91rem;margin-top:20px}
 .pricing{border:1px solid #edd8ec;border-radius:20px;background:linear-gradient(125deg,#fcf7ff,#fff3f7 75%,#fff8ec);max-width:700px;padding:33px;box-shadow:var(--soft-shadow)}
 .price{font-size:3rem;letter-spacing:-.065em;font-weight:800;line-height:1.2;margin:8px 0;color:#7c4bb6}
 .pricing p{color:var(--muted)}
+.plans{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}.plan{border:1px solid var(--border);border-radius:18px;padding:28px;background:#fff;box-shadow:var(--soft-shadow)}.plan h3{margin:0}.plan p{color:var(--muted);margin:0}.plan .price span{font-size:1rem;font-weight:500;letter-spacing:0;color:var(--muted)}@media(max-width:600px){.plans{grid-template-columns:1fr}}
 .policies{display:grid;grid-template-columns:1fr 1fr;gap:22px}
 .policy{border:1px solid var(--border);background:white;border-radius:17px;padding:25px;box-shadow:var(--soft-shadow)}
 .policy h3{margin:0 0 11px}.policy p{color:var(--muted);font-size:.9rem;margin:0 0 12px}
@@ -104,7 +105,7 @@ footer{border-top:1px solid #f0e8f2;padding:34px 0;color:#756f80;font-size:.83re
 <body>
   <header class="nav"><div class="container nav-inner">
     <a class="brand" href="#top"><img class="logo" src="assets/ig-dm-runner-icon.webp" width="39" height="39" alt="IG DM Runner logo"><span>IG DM Runner</span></a>
-    <nav class="menu" aria-label="Main navigation"><a href="#features">Features</a><a href="#preview">Preview</a><a href="#policies">Policies</a><a href="#contact">Contact</a></nav>
+    <nav class="menu" aria-label="Main navigation"><a href="#features">Features</a><a href="#preview">Preview</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></nav>
   </div></header>
   <main id="top">
     <div class="hero"><div class="container hero-flex">
@@ -139,16 +140,16 @@ footer{border-top:1px solid #f0e8f2;padding:34px 0;color:#756f80;font-size:.83re
       <div class="notice"><strong>Transparency note:</strong> These previews are illustrative. See the Chrome Web Store listing for current features. Use messaging features in accordance with applicable platform requirements.</div>
     </div></section>
     <section id="pricing"><div class="container"><div class="section-top"><span class="eyebrow">Pricing</span><h2>Flexible subscription plans</h2></div>
-      <div class="pricing"><span class="tag">Planned premium plans</span><h3>Monthly · Quarterly · Yearly</h3><p>Subscription prices and availability will be announced when checkout opens. Payments are not currently accepted through this website.</p><a class="btn secondary" href="mailto:israahefni3@gmail.com?subject=IG%20DMRunner%20Launch%20Updates">Ask about subscription availability →</a></div>
+      <div class="plans"><article class="plan"><h3>Monthly</h3><div class="price">$6 <span>/ month</span></div><p>Billed every month in USD.</p></article><article class="plan"><h3>Quarterly</h3><div class="price">$14 <span>/ 3 months</span></div><p>Billed every 3 months in USD.</p></article><article class="plan"><h3>Yearly</h3><div class="price">$55 <span>/ year</span></div><p>Billed every year in USD.</p></article></div><p class="micro">Checkout is not currently available through this website.</p>
     </div></section>
-    <section id="policies" style="padding-top:0"><div class="container"><div class="section-top"><span class="eyebrow">Important information</span><h2>Support, privacy & refunds</h2></div>
+    <section id="policies" style="padding-top:0"><div class="container"><div class="section-top"><span class="eyebrow">Important information</span><h2>Support & product information</h2></div>
       <div class="policies">
         <article class="policy" id="contact"><h3>Contact & support</h3><p>Questions about IG DM Runner, availability, purchases or technical problems? Contact the publisher:</p><p><a href="mailto:israahefni3@gmail.com">israahefni3@gmail.com</a></p><p class="small">Support is by email. Follow us on <a href="https://www.instagram.com/igdmrunner/" target="_blank" rel="noopener noreferrer">Instagram ↗</a> · <a href="https://www.youtube.com/channel/UCgCgiJLKu7GLvDxtzhGQqlg" target="_blank" rel="noopener noreferrer">YouTube ↗</a>.</p></article>
-        <article class="policy"><h3>Refund policy (draft)</h3><p>Paid checkout is not currently available through this website. Once sales begin, customers may request a refund within 14 days of purchase for failed activation, duplicate orders, or product functionality materially different from the advertised description.</p><p>Contact the support email with your order number. Refunds are subject to applicable consumer law and the checkout provider's policies. Terms will be finalized before checkout opens.</p></article>
-        <article class="policy"><h3>Website privacy</h3><p>This static website has no sign-in, analytics script, or tracking cookies configured by the publisher. Emailing us shares the information you choose to send. GitHub Pages may process technical requests under its own policies.</p></article>
+        
+        
         <article class="policy"><h3>Independent product</h3><p>IG DM Runner is an independent software project, not affiliated with, endorsed by, or sponsored by Instagram or Meta. Users must follow applicable platform policies and only contact people they are permitted to message.</p></article>
       </div>
     </div></section>
   </main>
-  <footer><div class="container foot"><span>© 2026 IG DM Runner</span><span><a href="https://www.instagram.com/igdmrunner/" target="_blank" rel="noopener noreferrer">Instagram ↗</a> · <a href="https://www.youtube.com/channel/UCgCgiJLKu7GLvDxtzhGQqlg" target="_blank" rel="noopener noreferrer">YouTube ↗</a> · <a href="mailto:israahefni3@gmail.com">Get in touch</a></span></div></footer>
+  <footer><div class="container foot"><span>© 2026 IG DM Runner</span><span><a href="https://www.instagram.com/igdmrunner/" target="_blank" rel="noopener noreferrer">Instagram ↗</a> · <a href="https://www.youtube.com/channel/UCgCgiJLKu7GLvDxtzhGQqlg" target="_blank" rel="noopener noreferrer">YouTube ↗</a></span></div></footer>
 </body></html>
