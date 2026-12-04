@@ -100,7 +100,8 @@ footer{border-top:1px solid #f0e8f2;padding:34px 0;color:#756f80;font-size:.83re
   .pricing{padding:24px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.feature,.btn{transition:none}}
-  </style>
+  .features{grid-template-columns:repeat(2,minmax(0,1fr))}.feature{min-height:0;padding:22px}.feature h3{margin-top:12px}.billing-toggle{display:flex;justify-content:center;gap:5px;margin:0 auto 24px;flex-wrap:wrap}.billing-toggle button{cursor:pointer;border:1px solid transparent;background:transparent;color:var(--muted);border-radius:100px;padding:8px 15px}.billing-toggle button[aria-pressed="true"]{background:#f2eaff;border-color:#e4d5f6;color:var(--purple);font-weight:700}.plans{max-width:850px;margin:auto;align-items:stretch}.plan{display:flex;flex-direction:column;gap:10px}.pro-plan{border:1.5px solid var(--purple)}.pro-plan h3{color:var(--purple)}.plan .price .price-amount{font-size:inherit;font-weight:inherit;letter-spacing:inherit;color:inherit}.plan-features{padding:20px 0 0;margin:10px 0 18px;border-top:1px solid var(--border);list-style:none;display:grid;gap:12px;flex:1}.plan-features li{display:flex;gap:9px;align-items:baseline}.plan-features li:before{content:"✓";color:#25845b;font-weight:800}.pro-plan .plan-features li:before{color:var(--purple)}.plan .btn{width:100%;margin-top:auto}.plan .plan-note{text-align:center;font-size:.8rem}.billing-detail{font-size:.85rem}@media(max-width:600px){.features{grid-template-columns:1fr}.plan{padding:22px}}
+</style>
 </head>
 <body>
   <header class="nav"><div class="container nav-inner">
@@ -124,24 +125,25 @@ footer{border-top:1px solid #f0e8f2;padding:34px 0;color:#756f80;font-size:.83re
         </div>
       </div>
     </div></div>
-    <section id="features"><div class="container"><div class="section-top"><span class="eyebrow">Product overview</span><h2>Designed for a simpler campaign workflow</h2><p>Explore IG DM Runner’s messaging workflow features. See the Chrome Web Store listing for current availability.</p></div>
-      <div class="features">
-        <article class="feature"><span class="glyph">⇧</span><h3>CSV & Excel imports</h3><p>Work from recipient lists and pasted usernames, with duplicate checks and validation.</p></article>
-        <article class="feature"><span class="glyph">ع</span><h3>Arabic & English</h3><p>Create message templates with proper right-to-left and left-to-right text support.</p></article>
-        <article class="feature"><span class="glyph">▦</span><h3>Campaign dashboard</h3><p>Organize campaigns, edit settings, and track progress in one focused workspace.</p></article>
-        <article class="feature"><span class="glyph">◷</span><h3>Campaign preferences</h3><p>Manage recipient settings and customize your messaging workflow, including automated delivery.</p></article>
-        <article class="feature"><span class="glyph">✓</span><h3>Recipient history</h3><p>Keep a record of reviewed contacts, status changes, and recorded outcomes.</p></article>
-        <article class="feature"><span class="glyph">↧</span><h3>Exportable progress</h3><p>Export campaign reports and contact progress without a complicated analytics platform.</p></article>
-      </div>
-    </div></section>
+    <section id="features"><div class="container"><div class="section-top"><span class="eyebrow">Product features</span><h2>Simplify your Instagram messaging workflow</h2><p>Everything you need to organize, manage and track your Instagram messaging campaigns in one place.</p></div><div class="features"><article class="feature"><span class="glyph" aria-hidden="true">♧</span><h3>Instagram DM Campaigns</h3><p>Create and manage permission-based messaging campaigns.</p></article>
+<article class="feature"><span class="glyph" aria-hidden="true">⇧</span><h3>CSV Username Import</h3><p>Import and organize your recipient lists effortlessly.</p></article>
+<article class="feature"><span class="glyph" aria-hidden="true">◷</span><h3>Flexible Sending Intervals</h3><p>Customize message timing to suit your workflow.</p></article>
+<article class="feature"><span class="glyph" aria-hidden="true">▦</span><h3>Campaign Management</h3><p>Organize and manage your campaigns from one place.</p></article>
+<article class="feature"><span class="glyph" aria-hidden="true">Ⅱ</span><h3>Pause &amp; Resume Controls</h3><p>Stay in control of your campaigns at any time.</p></article>
+<article class="feature"><span class="glyph" aria-hidden="true">↗</span><h3>Campaign Progress Tracking</h3><p>Monitor messaging activity and campaign progress.</p></article>
+<article class="feature"><span class="glyph" aria-hidden="true">ع</span><h3>English &amp; Arabic Support</h3><p>Compose messages in both languages with RTL support.</p></article>
+<article class="feature"><span class="glyph" aria-hidden="true">▣</span><h3>Local Browser Execution</h3><p>Manage your messaging workflow directly within Chrome.</p></article></div></div></section>
     <section id="preview" class="screens-section"><div class="container"><div class="section-top"><span class="eyebrow">Interface preview</span><h2>Preview the proposed interface</h2><p>These illustrations show a proposed campaign interface, not screenshots of a released product.</p></div>
       <div class="screen-grid"><div class="shot"><img src="assets/early-prototype-en.svg" alt="Illustrative English campaign dashboard design" loading="lazy"><div><strong>English design preview</strong><span>Concept illustration · Not a functioning extension screenshot</span></div></div>
       <div class="shot"><img src="assets/early-prototype-ar.svg" alt="Illustrative Arabic right-to-left message editing design" loading="lazy"><div><strong>Arabic & RTL design preview</strong><span>Concept illustration · Not a functioning extension screenshot</span></div></div></div>
       
     </div></section>
-    <section id="pricing"><div class="container"><div class="section-top"><span class="eyebrow">Pricing</span><h2>Flexible subscription plans</h2></div>
-      <div class="plans"><article class="plan"><h3>Monthly</h3><div class="price">$6 <span>/ month</span></div><p>Billed every month in USD.</p></article><article class="plan"><h3>Yearly</h3><div class="price">$50 <span>/ year</span></div><p>Billed every year in USD.</p></article></div><p class="micro">Checkout is not currently available through this website.</p>
-    </div></section>
+    <section id="pricing"><div class="container"><div class="section-top"><span class="eyebrow">Choose your plan</span><h2>Start free. Scale with Pro.</h2><p>Enjoy all the core features for free and upgrade whenever you need more capacity.</p></div>
+<div class="billing-toggle" role="group" aria-label="Billing interval"><button type="button" data-billing="monthly" aria-pressed="false">Monthly</button><button type="button" data-billing="annual" aria-pressed="true">Yearly · Save 31%</button></div>
+<div class="plans">
+<article class="plan"><h3>Free</h3><p>Perfect for getting started.</p><div class="price">$0 <span>/ forever</span></div><ul class="plan-features"><li><strong>1 DM campaign</strong></li><li><strong>Up to 10 usernames via CSV</strong></li><li>All core features</li></ul><a class="btn secondary" href="https://chromewebstore.google.com/detail/ig-dm-runner-%E2%80%93-instagram/lklihgaehbhbjcokpgcgcilhiekgagcj" target="_blank" rel="noopener noreferrer">Get Started Free</a><p class="plan-note">No credit card required</p></article>
+<article class="plan pro-plan"><h3>Pro</h3><p>Built for growing businesses.</p><div class="price" aria-live="polite"><span id="pro-price" class="price-amount">$4.17</span> <span>/ month</span></div><p id="pro-billing" class="billing-detail">$50 billed annually</p><ul class="plan-features"><li><strong>Unlimited DM campaigns</strong></li><li><strong>Up to 1,000 usernames via CSV</strong></li><li>All core features</li></ul><a class="btn" href="#contact">Contact us to upgrade</a><p class="plan-note">Cancel automatic renewal anytime</p></article>
+</div><p class="micro">Checkout is not currently available through this website. Campaign limits refer to campaign creation, not unlimited message delivery. Always follow Instagram's policies and message only permitted recipients.</p></div></section>
     <section id="policies" style="padding-top:0"><div class="container"><div class="section-top"><span class="eyebrow">Important information</span><h2>Support & product information</h2></div>
       <div class="policies">
         <article class="policy" id="contact"><h3>Contact & support</h3><p>Questions about IG DM Runner, availability, purchases or technical problems? Contact the publisher:</p><p><a href="mailto:israahefni3@gmail.com">israahefni3@gmail.com</a></p><p class="small">Support is by email. Follow us on <a href="https://www.instagram.com/igdmrunner/" target="_blank" rel="noopener noreferrer">Instagram ↗</a> · <a href="https://www.youtube.com/channel/UCgCgiJLKu7GLvDxtzhGQqlg" target="_blank" rel="noopener noreferrer">YouTube ↗</a>.</p></article>
@@ -152,4 +154,14 @@ footer{border-top:1px solid #f0e8f2;padding:34px 0;color:#756f80;font-size:.83re
     </div></section>
   </main>
   <footer><div class="container foot"><span>© 2026 IG DM Runner</span><span><a href="https://www.instagram.com/igdmrunner/" target="_blank" rel="noopener noreferrer">Instagram ↗</a> · <a href="https://www.youtube.com/channel/UCgCgiJLKu7GLvDxtzhGQqlg" target="_blank" rel="noopener noreferrer">YouTube ↗</a></span></div></footer>
+<script>
+document.querySelectorAll('[data-billing]').forEach(function(button){
+ button.addEventListener('click',function(){
+  var annual=button.dataset.billing==='annual';
+  document.querySelectorAll('[data-billing]').forEach(function(b){b.setAttribute('aria-pressed',String(b===button));});
+  document.getElementById('pro-price').textContent=annual?'$4.17':'$6';
+  document.getElementById('pro-billing').textContent=annual?'$50 billed annually':'$6 billed monthly';
+ });
+});
+</script>
 </body></html>
