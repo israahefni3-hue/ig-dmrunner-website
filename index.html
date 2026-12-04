@@ -139,10 +139,10 @@ footer{border-top:1px solid #f0e8f2;padding:34px 0;color:#756f80;font-size:.83re
       
     </div></section>
     <section id="pricing"><div class="container"><div class="section-top"><span class="eyebrow">Choose your plan</span><h2>Start free. Scale with Pro.</h2><p>Enjoy all the core features for free and upgrade whenever you need more capacity.</p></div>
-<div class="billing-toggle" role="group" aria-label="Billing interval"><button type="button" data-billing="monthly" aria-pressed="false">Monthly</button><button type="button" data-billing="annual" aria-pressed="true">Yearly · Save 31%</button></div>
+<div class="billing-toggle" role="group" aria-label="Billing interval"><button type="button" data-billing="monthly" aria-pressed="false">Monthly</button><button type="button" data-billing="annual" aria-pressed="true">Yearly · Save 30%</button></div>
 <div class="plans">
 <article class="plan"><h3>Free</h3><p>Perfect for getting started.</p><div class="price">$0 <span>/ forever</span></div><ul class="plan-features"><li><strong>1 DM campaign</strong></li><li><strong>Up to 10 usernames</strong></li><li>All core features</li></ul><a class="btn secondary" href="https://chromewebstore.google.com/detail/ig-dm-runner-%E2%80%93-instagram/lklihgaehbhbjcokpgcgcilhiekgagcj" target="_blank" rel="noopener noreferrer">Get Started Free</a><p class="plan-note">No credit card required</p></article>
-<article class="plan pro-plan"><h3>Pro</h3><p>Built for growing businesses.</p><div class="price" aria-live="polite"><span id="pro-price" class="price-amount">$4.17</span> <span>/ month</span></div><p id="pro-billing" class="billing-detail">$50 billed annually</p><ul class="plan-features"><li><strong>Unlimited DM campaigns</strong></li><li><strong>Up to 1,000 usernames</strong></li><li>All core features</li></ul><a class="btn" href="#contact">Contact us to upgrade</a><p class="plan-note">Cancel automatic renewal anytime</p></article>
+<article class="plan pro-plan"><h3>Pro</h3><p>Built for growing businesses.</p><div class="price" aria-live="polite"><span id="pro-price" class="price-amount">$4.17</span> <span>/ month</span></div><p id="pro-billing" class="billing-detail">$49.99 billed annually</p><ul class="plan-features"><li><strong>Unlimited DM campaigns</strong></li><li><strong>Up to 1,000 usernames</strong></li><li>All core features</li></ul><a class="btn" href="#contact">Contact us to upgrade</a><p class="plan-note">Cancel automatic renewal anytime</p></article>
 </div><p class="micro">Checkout is not currently available through this website. Campaign limits refer to campaign creation, not unlimited message delivery. Always follow Instagram's policies and message only permitted recipients.</p></div></section>
     <section id="policies" style="padding-top:0"><div class="container"><div class="section-top"><span class="eyebrow">Important information</span><h2>Support & product information</h2></div>
       <div class="policies">
@@ -159,8 +159,8 @@ document.querySelectorAll('[data-billing]').forEach(function(button){
  button.addEventListener('click',function(){
   var annual=button.dataset.billing==='annual';
   document.querySelectorAll('[data-billing]').forEach(function(b){b.setAttribute('aria-pressed',String(b===button));});
-  document.getElementById('pro-price').textContent=annual?'$4.17':'$6';
-  document.getElementById('pro-billing').textContent=annual?'$50 billed annually':'$6 billed monthly';
+  document.getElementById('pro-price').textContent=annual?'$4.17':'$5.99';
+  document.getElementById('pro-billing').textContent=annual?'$49.99 billed annually':'$5.99 billed monthly';
  });
 });
 </script>
